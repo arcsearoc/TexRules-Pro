@@ -1,0 +1,140 @@
+{
+  "generalProperties": {
+    "m_TextureType": {
+      "name": "m_TextureType",
+      "suggestions": [
+        { "value": "0", "description": "Texture Type: Default", "category": "Basic" },
+        { "value": "1", "description": "Texture Type: Normal Map", "category": "Basic" },
+        { "value": "8", "description": "Texture Type: Sprite", "category": "Basic" },
+        { "value": "6", "description": "Texture Type: Lightmap", "category": "Basic" },
+        { "value": "9", "description": "Texture Type: GUI", "category": "Basic" },
+        { "value": "7", "description": "Texture Type: Cursor", "category": "Basic" }
+      ]
+    },
+    "m_sRGBTexture": {
+      "name": "m_sRGBTexture",
+      "suggestions": [
+        { "value": "1", "description": "Enable sRGB Color Space", "category": "Color" },
+        { "value": "0", "description": "Disable sRGB Color Space", "category": "Color" }
+      ]
+    },
+    "m_AlphaIsTransparency": {
+      "name": "m_AlphaIsTransparency",
+      "suggestions": [
+        { "value": "1", "description": "Alpha Channel as Transparency", "category": "Transparency" },
+        { "value": "0", "description": "Alpha Channel not as Transparency", "category": "Transparency" }
+      ]
+    },
+    "m_IsReadable": {
+      "name": "m_IsReadable",
+      "suggestions": [
+        { "value": "1", "description": "Read/Write Enabled", "category": "Access" },
+        { "value": "0", "description": "Read/Write Disabled", "category": "Access" }
+      ]
+    },
+    "m_EnableMipMap": {
+      "name": "m_EnableMipMap",
+      "suggestions": [
+        { "value": "1", "description": "Enable Mipmap", "category": "Mipmap" },
+        { "value": "0", "description": "Disable Mipmap", "category": "Mipmap" }
+      ]
+    },
+    "m_TextureSettings.m_WrapMode": {
+      "name": "m_TextureSettings.m_WrapMode",
+      "suggestions": [
+        { "value": "0", "description": "Wrap Mode: Repeat", "category": "Wrap" },
+        { "value": "1", "description": "Wrap Mode: Clamp", "category": "Wrap" },
+        { "value": "2", "description": "Wrap Mode: Mirror", "category": "Wrap" },
+        { "value": "3", "description": "Wrap Mode: Mirror Once", "category": "Wrap" }
+      ]
+    },
+    "m_TextureSettings.m_FilterMode": {
+      "name": "m_TextureSettings.m_FilterMode",
+      "suggestions": [
+        { "value": "0", "description": "Filter Mode: Point (Pixel Perfect)", "category": "Filter" },
+        { "value": "1", "description": "Filter Mode: Bilinear", "category": "Filter" },
+        { "value": "2", "description": "Filter Mode: Trilinear", "category": "Filter" }
+      ]
+    },
+    "m_TextureSettings.m_AnisoLevel": {
+      "name": "m_TextureSettings.m_AnisoLevel",
+      "suggestions": [
+        { "value": "0", "description": "Anisotropic Level: 0", "category": "Anisotropic" },
+        { "value": "1", "description": "Anisotropic Level: 1", "category": "Anisotropic" },
+        { "value": "2", "description": "Anisotropic Level: 2", "category": "Anisotropic" },
+        { "value": "4", "description": "Anisotropic Level: 4", "category": "Anisotropic" },
+        { "value": "8", "description": "Anisotropic Level: 8", "category": "Anisotropic" },
+        { "value": "16", "description": "Anisotropic Level: 16", "category": "Anisotropic" }
+      ]
+    },
+    "m_NPOTScale": {
+      "name": "m_NPOTScale",
+      "suggestions": [
+        { "value": "0", "description": "Non-Power of 2: None", "category": "NPOT" },
+        { "value": "1", "description": "Non-Power of 2: To Nearest", "category": "NPOT" },
+        { "value": "2", "description": "Non-Power of 2: To Larger", "category": "NPOT" },
+        { "value": "3", "description": "Non-Power of 2: To Smaller", "category": "NPOT" }
+      ]
+    },
+    "m_CrunchedCompression": {
+      "name": "m_CrunchedCompression",
+      "suggestions": [
+        { "value": "1", "description": "Enable Crunched Compression", "category": "Compression" },
+        { "value": "0", "description": "Disable Crunched Compression", "category": "Compression" }
+      ]
+    },
+    "m_SpritePixelsToUnits": {
+      "name": "m_SpritePixelsToUnits",
+      "suggestions": [
+        { "value": "32", "description": "Sprite Pixels Per Unit: 32", "category": "Sprite" },
+        { "value": "64", "description": "Sprite Pixels Per Unit: 64", "category": "Sprite" },
+        { "value": "100", "description": "Sprite Pixels Per Unit: 100", "category": "Sprite" },
+        { "value": "128", "description": "Sprite Pixels Per Unit: 128", "category": "Sprite" }
+      ]
+    },
+    "m_MipMapMode": { "name": "m_MipMapMode" },
+    "m_LinearTexture": { "name": "m_LinearTexture" },
+    "m_FadeOut": { "name": "m_FadeOut" },
+    "m_BorderMipMap": { "name": "m_BorderMipMap" },
+    "m_MipMapsPreserveCoverage": { "name": "m_MipMapsPreserveCoverage" },
+    "m_AlphaTestReferenceValue": { "name": "m_AlphaTestReferenceValue" },
+    "m_MipMapFadeDistanceStart": { "name": "m_MipMapFadeDistanceStart" },
+    "m_MipMapFadeDistanceEnd": { "name": "m_MipMapFadeDistanceEnd" },
+    "m_ConvertToNormalMap": { "name": "m_ConvertToNormalMap" },
+    "m_ExternalNormalMap": { "name": "m_ExternalNormalMap" },
+    "m_HeightScale": { "name": "m_HeightScale" },
+    "m_NormalMapFilter": { "name": "m_NormalMapFilter" },
+    "m_FlipGreenChannel": { "name": "m_FlipGreenChannel" },
+    "m_StreamingMipmaps": { "name": "m_StreamingMipmaps" },
+    "m_StreamingMipmapsPriority": { "name": "m_StreamingMipmapsPriority" },
+    "m_VTOnly": { "name": "m_VTOnly" },
+    "m_IgnoreMipmapLimit": { "name": "m_IgnoreMipmapLimit" },
+    "m_GrayScaleToAlpha": { "name": "m_GrayScaleToAlpha" },
+    "m_GenerateCubemap": { "name": "m_GenerateCubemap" },
+    "m_CubemapConvolution": { "name": "m_CubemapConvolution" },
+    "m_SeamlessCubemap": { "name": "m_SeamlessCubemap" },
+    "m_TextureFormat": { "name": "m_TextureFormat" },
+    "m_MaxTextureSize": { "name": "m_MaxTextureSize" },
+    "m_SpriteMode": { "name": "m_SpriteMode" },
+    "m_SpriteExtrude": { "name": "m_SpriteExtrude" },
+    "m_SpriteMeshType": { "name": "m_SpriteMeshType" },
+    "m_Alignment": { "name": "m_Alignment" },
+    "m_SpritePivot": { "name": "m_SpritePivot" },
+    "m_SpriteBorder": { "name": "m_SpriteBorder" },
+    "m_SpriteGenerateFallbackPhysicsShape": { "name": "m_SpriteGenerateFallbackPhysicsShape" },
+    "m_AlphaUsage": { "name": "m_AlphaUsage" },
+    "m_SpriteTessellationDetail": { "name": "m_SpriteTessellationDetail" },
+    "m_TextureShape": { "name": "m_TextureShape" },
+    "m_SingleChannelComponent": { "name": "m_SingleChannelComponent" },
+    "m_FlipbookRows": { "name": "m_FlipbookRows" },
+    "m_FlipbookColumns": { "name": "m_FlipbookColumns" },
+    "m_MaxTextureSizeSet": { "name": "m_MaxTextureSizeSet" },
+    "m_CompressionQualitySet": { "name": "m_CompressionQualitySet" },
+    "m_TextureFormatSet": { "name": "m_TextureFormatSet" },
+    "m_IgnorePngGamma": { "name": "m_IgnorePngGamma" },
+    "m_ApplyGammaDecoding": { "name": "m_ApplyGammaDecoding" },
+    "m_Swizzle": { "name": "m_Swizzle" },
+    "m_CookieLightType": { "name": "m_CookieLightType" },
+    "m_MipmapLimitGroupName": { "name": "m_MipmapLimitGroupName" }
+  }
+}

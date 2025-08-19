@@ -1,0 +1,124 @@
+{
+  "platformProperties": {
+    "m_MaxTextureSize": {
+      "name": "m_MaxTextureSize",
+      "suggestions": [
+        {
+          "platform": "Android",
+          "values": [
+            { "value": "32", "description": "Android Max Texture Size: 32", "category": "Android" },
+            { "value": "64", "description": "Android Max Texture Size: 64", "category": "Android" },
+            { "value": "128", "description": "Android Max Texture Size: 128", "category": "Android" },
+            { "value": "256", "description": "Android Max Texture Size: 256", "category": "Android" },
+            { "value": "512", "description": "Android Max Texture Size: 512", "category": "Android" },
+            { "value": "1024", "description": "Android Max Texture Size: 1024", "category": "Android" },
+            { "value": "2048", "description": "Android Max Texture Size: 2048", "category": "Android" }
+          ]
+        },
+        {
+          "platform": "iPhone",
+          "values": [
+            { "value": "32", "description": "iPhone Max Texture Size: 32", "category": "iPhone" },
+			{ "value": "64", "description": "iPhone Max Texture Size: 64", "category": "iPhone" },
+			{ "value": "128", "description": "iPhone Max Texture Size: 128", "category": "iPhone" },
+			{ "value": "256", "description": "iPhone Max Texture Size: 256", "category": "iPhone" },
+			{ "value": "512", "description": "iPhone Max Texture Size: 512", "category": "iPhone" },
+            { "value": "1024", "description": "iPhone Max Texture Size: 1024", "category": "iPhone" },
+            { "value": "2048", "description": "iPhone Max Texture Size: 2048", "category": "iPhone" }
+          ]
+        },
+        {
+          "platform": "Standalone",
+          "values": [
+            { "value": "32", "description": "PC Max Texture Size: 32", "category": "PC" },
+			{ "value": "64", "description": "PC Max Texture Size: 64", "category": "PC" },
+			{ "value": "128", "description": "PC Max Texture Size: 128", "category": "PC" },
+			{ "value": "256", "description": "PC Max Texture Size: 256", "category": "PC" },
+			{ "value": "512", "description": "PC Max Texture Size: 512", "category": "PC" },
+			{ "value": "1024", "description": "PC Max Texture Size: 1024", "category": "PC" },
+            { "value": "2048", "description": "PC Max Texture Size: 2048", "category": "PC" },
+            { "value": "4096", "description": "PC Max Texture Size: 4096", "category": "PC" }
+          ]
+        }
+      ]
+    },
+    "m_TextureFormat": {
+      "name": "m_TextureFormat",
+      "suggestions": [
+        {
+          "platform": "Android",
+          "values": [
+            { "value": "48", "description": "Android Format: ASTC 4x4 (High Quality)", "category": "Android" },
+			{ "value": "49", "description": "Android Format: ASTC 5x5 (Balanced)", "category": "Android" },
+            { "value": "50", "description": "Android Format: ASTC 6x6 (Balanced)", "category": "Android" },
+            { "value": "51", "description": "Android Format: ASTC 8x8 (Small Size)", "category": "Android" },
+			{ "value": "52", "description": "Android Format: ASTC 10x10 (Small Size)", "category": "Android" },
+			{ "value": "53", "description": "Android Format: ASTC 12x12 (Small Size)", "category": "Android" },
+            { "value": "45", "description": "Android Format: ETC2 RGBA8", "category": "Android" },
+            { "value": "43", "description": "Android Format: ETC2 RGB4", "category": "Android" }
+          ]
+        },
+        {
+          "platform": "iPhone",
+          "values": [
+            { "value": "48", "description": "iPhone Format: ASTC 4x4", "category": "iPhone" },
+            { "value": "49", "description": "iPhone Format: ASTC 5x5", "category": "iPhone" },
+			{ "value": "50", "description": "iPhone Format: ASTC 6x6", "category": "iPhone" },
+			{ "value": "51", "description": "iPhone Format: ASTC 8x8", "category": "iPhone" },
+			{ "value": "52", "description": "iPhone Format: ASTC 10x10", "category": "iPhone" },
+			{ "value": "53", "description": "iPhone Format: ASTC 12x12", "category": "iPhone" },
+            { "value": "33", "description": "iPhone Format: PVRTC RGBA4", "category": "iPhone" },
+            { "value": "32", "description": "iPhone Format: PVRTC RGB4", "category": "iPhone" }
+          ]
+        },
+        {
+          "platform": "Standalone",
+          "values": [
+            { "value": "10", "description": "PC Format: DXT1 (No Alpha)", "category": "PC" },
+            { "value": "12", "description": "PC Format: DXT5 (With Alpha)", "category": "PC" },
+            { "value": "62", "description": "PC Format: BC7 (High Quality)", "category": "PC" }
+          ]
+        }
+      ]
+    },
+    "m_CompressionQuality": { 
+		"name": "m_CompressionQuality",
+		"suggestions": [
+        {
+          "platform": "Android",
+          "values": [
+            { "value": "0", "description": "Fast", "category": "Android" },
+			{ "value": "50", "description": "Normal", "category": "Android" },
+            { "value": "100", "description": "Best", "category": "Android" }
+          ]
+        },
+        {
+          "platform": "iPhone",
+          "values": [
+            { "value": "0", "description": "Fast", "category": "iPhone" },
+            { "value": "50", "description": "Normal", "category": "iPhone" },
+			{ "value": "100", "description": "Best", "category": "iPhone" }
+          ]
+        }
+      ]
+	},
+    "m_AllowsAlphaSplitting": { "name": "m_AllowsAlphaSplitting" },
+    "m_ResizeAlgorithm": { "name": "m_ResizeAlgorithm" },
+    "m_TextureCompression": { 
+		"name": "m_TextureCompression",
+		"suggestions": [
+        {
+          "platform": "DefaultTexturePlatform",
+          "values": [
+            { "value": "0", "description": "None", "category": "PC" },
+			{ "value": "3", "description": "Low Quality", "category": "PC" },
+            { "value": "1", "description": "Normal Quality", "category": "PC" },
+			{ "value": "2", "description": "High Quality", "category": "PC" }
+          ]
+        }
+      ]
+	},
+    "m_CrunchedCompression": { "name": "m_CrunchedCompression" },
+    "m_Overridden": { "name": "m_Overridden" }
+  }
+}
