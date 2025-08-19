@@ -48,7 +48,6 @@ namespace TexRulesPro
         // 添加模式选择
         private int _addMode = 1; // 0: 搜索条件, 1: 目标纹理参数 (默认选中第二个)
 
-        [MenuItem("TexRules Pro/Rule Editor")]
         public static void ShowWindow()
         {
             var win = GetWindow<RuleEditorWindow>("TexRules Pro");
